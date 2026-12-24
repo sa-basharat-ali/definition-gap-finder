@@ -48,4 +48,6 @@ agreement.
 | `run.py` | the questions, their definitions, and the ranked report |
 | `index.html` | the onboarding playbook and the report, as one page |
 
+Plain-language article: [Which churn rate is correct?](https://www.basharat.net/blog/which-churn-rate-is-correct)
+
 Syed Ahmed Basharat Ali · sabasharat.ali@gmail.com · basharat.net
